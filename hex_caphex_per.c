@@ -1,17 +1,16 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                       :::      ::::::::    */
-/*   hex_HEX_per.c                                     :+:      :+:    :+:    */
+/*   hex_caphex_per.c                                  :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
 /*   By: jshabane <jshabane@student.42amman.com>   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/07 19:15:04 by jshabane         #+#    #+#              */
-/*   Updated: 2026/11/08 16:44:35 by jshabane        ###   ########.fr        */
+/*   Updated: 2026/12/26 19:09:41 by jshabane        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "./milestone_0/libft.h"
-#include <stdarg.h>
+#include "ft_printf.h"
 
 static int	print_cap_hexa(unsigned int d)
 {
@@ -20,7 +19,7 @@ static int	print_cap_hexa(unsigned int d)
 
 	count = 0;
 	s = "0123456789ABCDEF";
-	if (d <= 15 && d >= 0)
+	if (d <= 15)
 	{
 		write(1, &s[d % 16], 1);
 		return (1);
@@ -40,7 +39,7 @@ static int	print_hexa(unsigned int d)
 
 	count = 0;
 	s = "0123456789abcdef";
-	if (d <= 15 && d >= 0)
+	if (d <= 15)
 	{
 		write(1, &s[d % 16], 1);
 		return (1);

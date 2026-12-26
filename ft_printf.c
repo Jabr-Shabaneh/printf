@@ -6,12 +6,11 @@
 /*   By: jshabane <jshabane@student.42amman.com>   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/07 17:10:49 by jshabane         #+#    #+#              */
-/*   Updated: 2026/11/15 14:25:52 by jshabane        ###   ########.fr        */
+/*   Updated: 2026/12/26 19:13:08 by jshabane        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "./milestone_0/libft.h"
-#include <stdarg.h>
+#include "ft_printf.h"
 
 int	ft_printf(const char *format, ...)
 {
@@ -32,7 +31,9 @@ int	ft_printf(const char *format, ...)
 		}
 		else if (format[i] == '%')
 		{
-			count = branching(format[i + 1], args, count);
+			if (format[i + 1] == '\0')
+				break ;
+			count = branching(format[i + 1], &args, count);
 			i = i + 2;
 		}
 	}

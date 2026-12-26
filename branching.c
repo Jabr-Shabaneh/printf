@@ -6,11 +6,11 @@
 /*   By: jshabane <jshabane@student.42amman.com>   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/07 18:01:00 by jshabane         #+#    #+#              */
-/*   Updated: 2026/11/08 16:44:51 by jshabane        ###   ########.fr        */
+/*   Updated: 2026/12/26 16:45:11 by jshabane        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdarg.h>
+#include "ft_printf.h"
 
 int	branching(char c, va_list *args, int count)
 {

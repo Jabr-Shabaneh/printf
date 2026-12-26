@@ -6,12 +6,11 @@
 /*   By: jshabane <jshabane@student.42amman.com>   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/07 18:28:04 by jshabane         #+#    #+#              */
-/*   Updated: 2026/11/15 14:07:58 by jshabane        ###   ########.fr        */
+/*   Updated: 2026/12/26 19:09:02 by jshabane        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "./milestone_0/libft.h"
-#include <stdarg.h>
+#include "ft_printf.h"
 
 static int	print_pointer(void *ptr, int count)
 {
@@ -29,7 +28,7 @@ static int	print_pointer(void *ptr, int count)
 		write(1, "0x", 2);
 		count = count + 2;
 	}
-	if ((unsigned long) ptr <= 15 && (unsigned long) ptr >= 0)
+	if ((unsigned long) ptr <= 15)
 	{
 		write(1, &s[(unsigned long) ptr % 16], 1);
 		return (count + 1);

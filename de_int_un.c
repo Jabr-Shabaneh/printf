@@ -6,12 +6,11 @@
 /*   By: jshabane <jshabane@student.42amman.com>   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/07 18:54:03 by jshabane         #+#    #+#              */
-/*   Updated: 2026/11/08 16:43:22 by jshabane        ###   ########.fr        */
+/*   Updated: 2026/12/26 19:29:48 by jshabane        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "milestone_0/libft.h"
-#include <stdarg.h>
+#include "ft_printf.h"
 
 static int	print_un_decimel(unsigned int d)
 {
@@ -19,7 +18,7 @@ static int	print_un_decimel(unsigned int d)
 	int		count;
 
 	count = 0;
-	if (d <= 9 && d >= 0)
+	if (d <= 9)
 	{
 		prt1 = d + '0';
 		write(1, &prt1, 1);
@@ -46,6 +45,8 @@ int	de_int_un(va_list *args, char c, int i)
 	{
 		n = va_arg(*args, int);
 		p = ft_itoa(n);
+		if (p == NULL)
+			return (0);
 		ft_putstr_fd(p, 1);
 		i = ft_strlen(p);
 		free(p);
